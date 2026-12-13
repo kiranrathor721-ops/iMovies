@@ -1,0 +1,128 @@
+:root {
+  --imovies-bg: #f6f7fa;
+  --imovies-surface: #ffffff;
+  --imovies-border: #e5e8ef;
+  --imovies-ink: #0f172a;
+  --imovies-muted: #5b6476;
+  --imovies-accent: #0f766e;
+  --imovies-accent-dark: #115e59;
+  --imovies-accent-soft: #ccfbf1;
+  --imovies-gold: #d97706;
+}
+
+body {
+  background-color: var(--imovies-bg);
+  color: var(--imovies-ink);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.btn-teal {
+  background-color: var(--imovies-accent);
+  border-color: var(--imovies-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-teal:hover,
+.btn-teal:focus {
+  background-color: var(--imovies-accent-dark);
+  border-color: var(--imovies-accent-dark);
+  color: #ffffff;
+}
+
+.btn-outline-teal {
+  color: var(--imovies-accent);
+  border-color: var(--imovies-accent);
+  font-weight: 600;
+}
+
+.btn-outline-teal:hover {
+  background-color: var(--imovies-accent);
+  color: #ffffff;
+}
+
+.text-teal {
+  color: var(--imovies-accent) !important;
+}
+
+.bg-teal-soft {
+  background-color: #ecfdf5 !important;
+  color: var(--imovies-accent-dark) !important;
+}
+
+.imovies-card {
+  background-color: var(--imovies-surface);
+  border: 1px solid var(--imovies-border);
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+}
+
+.movie-poster-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-poster-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.seat-btn {
+  width: 34px;
+  height: 32px;
+  border-radius: 7px 7px 4px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #1e293b;
+  transition: all 0.14s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.seat-btn:hover:not(:disabled) {
+  border-color: var(--imovies-accent);
+  background-color: #f0fdfa;
+}
+
+.seat-btn.seat-vip {
+  border-color: #fcd34d;
+  background-color: #fffbeb;
+  color: #92400e;
+}
+
+.seat-btn.seat-selected {
+  background-color: var(--imovies-accent);
+  border-color: var(--imovies-accent-dark);
+  color: #ffffff;
+}
+
+.seat-btn.seat-booked {
+  background-color: #e2e8f0;
+  border-color: #cbd5e1;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.seat-btn.seat-locked-other {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+  color: #b45309;
+  cursor: not-allowed;
+}
+
+.cinema-screen-arc {
+  height: 10px;
+  max-width: 440px;
+  margin: 0 auto 6px;
+  border-top: 4px solid var(--imovies-accent);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  opacity: 0.7;
+}
